@@ -2,7 +2,7 @@
 With this visualizer, users will be able to 
 
 * Select array input size
-* Select which sorting algorithm to user
+* Select which sorting algorithm to use
 * Generate new array after sorting
 * Color selection?
 
